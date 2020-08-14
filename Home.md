@@ -1,1 +1,1 @@
-En un lugar de la mancha de cuyo nombre no quiero acordarme, no ... bla bla bla
+En un lugar de la mancha de cuyo nombre no quiero acordarme... y continua bla bla bla
